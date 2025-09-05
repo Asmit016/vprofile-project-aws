@@ -1,0 +1,40 @@
+# Maven build
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Logs
+*.log
+logs/
+*.out
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment & credentials
+*.pem
+*.key
+*.crt
+*.env
+*.tfstate
+*.tfstate.backup
+
+# Backup files
+*.swp
+*.swo
+*~
